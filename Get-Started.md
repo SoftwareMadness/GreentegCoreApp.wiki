@@ -10,5 +10,13 @@
 ## Step 2
 
       Extract the File downloaded from github and open the .csproj file in visual studio. 
-## Step 3
+# Step 3
+      Open the Tizen SDK Device Manager in Windows simply search Device Manager and click the BLUE icon.
+# Step 4
+      Click the Scan for devices button.
+# Step 5
+      Select your Watch it shows the ip.
+# Step 6
+      Click on the Toggle button on the right.
+## Step 7
       It's done, happy coding (;
