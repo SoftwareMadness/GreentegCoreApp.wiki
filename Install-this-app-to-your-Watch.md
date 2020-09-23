@@ -1,13 +1,5 @@
 # What you will need
       A Watch and the things in the Getting Started Page.
-# Step 1
-      Open the Tizen SDK Device Manager in Windows simply search Device Manager and click the BLUE icon.
-# Step 2
-      Click the Scan for devices button.
-# Step 3
-      Select your Watch it shows the ip.
-# Step 4 
-      Click on the Toggle button on the right.
 # Step 5
       Close the device scan window and go to Visual studio.
 # Step 6
