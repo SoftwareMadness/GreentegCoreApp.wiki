@@ -2,6 +2,13 @@
       A Watch and the things in the Getting Started Page.
 # Step 1
       Go to Visual studio.
+# Step 1.5 (New Algorithm.)
+      Right click on the Project directory thingi (the green c# icon) and click Add and than Dependencies
+      A little dependency window Opens.
+      Click on Browse in the Left selection thing
+      And then click the Browse button on bottom.
+      Find your LibBLEHTP.dll file (Propably in the Downloads Folder ;) ) and click on it.
+      Click OK. 
 # Step 2
       Right click on the Project directory thingi (the green c# icon) and click Build.
 # Step 3
