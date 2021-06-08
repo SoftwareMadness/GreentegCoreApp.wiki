@@ -2,7 +2,7 @@
 
 ## What you'll need
 
-      First of all, you need Visual Studio (i use community edition) and the Tizen extension here is the link https://docs.tizen.org/application/vstools/install/.
+      First of all, you need Visual Studio (i use the community edition) and the Tizen extension here is the link https://docs.tizen.org/application/vstools/install/.
 
 ## Step 1
       Install visual studio and the extension.
@@ -20,3 +20,6 @@
       Click on the Toggle button on the right.
 ## Step 7
       It's done, happy coding (;
+
+
+jhvbsfzihghuj bfoiglzouhuioiguzhggra87wiuld<igzbhgwkuea.sifgzqteb76iaisueiztfgn
