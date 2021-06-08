@@ -20,6 +20,3 @@
       Click on the Toggle button on the right.
 ## Step 7
       It's done, happy coding (;
-
-
-jhvbsfzihghuj bfoiglzouhuioiguzhggra87wiuld<igzbhgwkuea.sifgzqteb76iaisueiztfgn
